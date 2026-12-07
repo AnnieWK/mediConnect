@@ -1,7 +1,14 @@
-# Flutter-related
-**/Flutter/ephemeral/
-**/Pods/
+gradle-wrapper.jar
+/.gradle
+/captures/
+/gradlew
+/gradlew.bat
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
 
-# Xcode-related
-**/dgph
-**/xcuserdata/
+# Remember to never publicly share your keystore.
+# See https://flutter.dev/to/reference-keystore
+key.properties
+**/*.keystore
+**/*.jks
